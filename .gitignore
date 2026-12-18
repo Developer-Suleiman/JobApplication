@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+
+# Secrets: never commit real .env files
+.env
+.env.*
+!.env.example
+
+# Editor tools
+.qodo/
+.vscode/
